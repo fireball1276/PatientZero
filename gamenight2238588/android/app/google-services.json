@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "283325672657",
+    "project_id": "patientzero-3062e",
+    "storage_bucket": "patientzero-3062e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:283325672657:android:6d4345eac0a37bdb2fe9f0",
+        "android_client_info": {
+          "package_name": "ca.scriptdude.gamenight2238588"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1b7jU7tAILqlgjA6XSLzivR1IJn6W2A4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
